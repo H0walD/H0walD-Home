@@ -58,7 +58,7 @@
 2. URL dieses Repositories eintragen, Typ **Integration**, hinzufügen.
 3. **H0walD Home** suchen, herunterladen und Home Assistant neu starten.
 4. **Einstellungen → Geräte & Dienste → Integration hinzufügen → H0walD Home**.
-5. In der Seitenleiste erscheint **H0walD Home**.
+5. In der Seitenleiste erscheint **H0walD Home**. Ob der Editor in der Seitenleiste steht, stellst du unter **Geräte & Dienste → H0walD Home → Konfigurieren** ein. Ohne Seitenleiste öffnest du ihn über das Gerät „H0walD Home“ → **Öffnen**. Der Editor ist immer nur für Administratoren sichtbar.
 
 Ab Home Assistant **2026.3** zeigt HA unter Geräte & Dienste auch das eigene H0walD-Home-Symbol (aus `custom_components/h0wald_home/brand/`).
 

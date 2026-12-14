@@ -3,11 +3,25 @@
     "step": {
       "user": {
         "title": "H0walD Home",
-        "description": "Adds the H0walD Home dashboard editor to the sidebar (visible to administrators only)."
+        "description": "Sets up the H0walD Home dashboard editor. Only administrators can see it. You can also open it via Settings → Devices & services → H0walD Home.",
+        "data": {
+          "show_in_sidebar": "Show editor in the sidebar"
+        }
       }
     },
     "abort": {
       "single_instance_allowed": "H0walD Home is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "H0walD Home",
+        "description": "Without the sidebar entry, open the editor via Settings → Devices & services → H0walD Home → device \"H0walD Home\" → Visit. The editor is always admin-only.",
+        "data": {
+          "show_in_sidebar": "Show editor in the sidebar"
+        }
+      }
     }
   }
 }

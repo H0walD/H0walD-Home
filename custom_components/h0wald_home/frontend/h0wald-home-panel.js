@@ -1,4 +1,4 @@
-/*! H0walD Home 1.5.1 · Dashboard-Editor für Home Assistant · MIT-Lizenz
+/*! H0walD Home 1.6.0 · Dashboard-Editor für Home Assistant · MIT-Lizenz
  *  Enthält js-yaml 4.1.0 (MIT, github.com/nodeca/js-yaml) */
 (function(){
 /*! js-yaml 4.1.0 https://github.com/nodeca/js-yaml @license MIT */
@@ -626,8 +626,12 @@ class H0waldHomePanel extends HTMLElement{
 }
 class H0waldHomeCard extends H0waldHomePanel{
  setConfig(c){this._cfg=c||{}}
- getCardSize(){return 20}
- connectedCallback(){this.setAttribute('card','');super.connectedCallback()}
+ getCardSize(){return this._init?20:0}
+ /* Als Karte im Dashboard: nur für Administratoren, für alle anderen bleibt sie leer */
+ _admin(){return!!(this._h&&this._h.user&&this._h.user.is_admin)}
+ _gate(){if(this._init||!this.isConnected||!this._h)return;if(this._admin())super.connectedCallback();else{this.style.display='none'}}
+ connectedCallback(){this.setAttribute('card','');this._gate()}
+ set hass(h){this._h=h;if(this._onHass)this._onHass(h);else this._gate()}
 }
 if(!customElements.get('h0wald-home-panel'))customElements.define('h0wald-home-panel',H0waldHomePanel);
 if(!customElements.get('h0wald-home-card'))customElements.define('h0wald-home-card',H0waldHomeCard);

@@ -1,5 +1,14 @@
 # Änderungen
 
+## 1.6.0 – Editor nur für Admins, auch ohne Seitenleiste
+
+### Neu
+- **Optionen der Integration:** Unter Einstellungen → Geräte & Dienste → H0walD Home → **Konfigurieren** lässt sich einstellen, ob der Editor in der Seitenleiste erscheint.
+- **Einstieg im Backend:** Die Integration legt ein Gerät „H0walD Home“ an. Dort öffnet **Öffnen** den Editor, auch wenn er nicht in der Seitenleiste steht.
+- **Editor-Tab im Dashboard nur für Admins:** Die Karte `custom:h0wald-home-card` zeigt sich nur noch Administratoren. Für alle anderen bleibt sie leer und unsichtbar.
+
+Der Editor selbst war und bleibt nur für Administratoren erreichbar.
+
 ## 1.5.1 – Hintergrund und eigener Schatten
 
 ### Neu

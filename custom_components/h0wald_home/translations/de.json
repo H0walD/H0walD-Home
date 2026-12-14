@@ -3,11 +3,25 @@
     "step": {
       "user": {
         "title": "H0walD Home",
-        "description": "Fügt den Dashboard-Editor „H0walD Home“ in der Seitenleiste hinzu (nur für Administratoren sichtbar)."
+        "description": "Richtet den Dashboard-Editor „H0walD Home“ ein. Er ist nur für Administratoren sichtbar. Später erreichst du ihn auch über Einstellungen → Geräte & Dienste → H0walD Home.",
+        "data": {
+          "show_in_sidebar": "Editor in der Seitenleiste zeigen"
+        }
       }
     },
     "abort": {
       "single_instance_allowed": "H0walD Home ist bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "H0walD Home",
+        "description": "Ohne Seitenleiste öffnest du den Editor über Einstellungen → Geräte & Dienste → H0walD Home → Gerät „H0walD Home“ → Öffnen. Der Editor bleibt immer nur für Administratoren erreichbar.",
+        "data": {
+          "show_in_sidebar": "Editor in der Seitenleiste zeigen"
+        }
+      }
     }
   }
 }
